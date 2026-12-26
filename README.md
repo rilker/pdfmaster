@@ -40,7 +40,9 @@
 2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** → **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. Clique em **Próximo** até **Concluir**. Não precisa ser administrador nem instalar mais nada.
 
-<sub>Para conferir o arquivo (SHA-256): `320229c99b3555cd6b372f41f17c86a2de9196c7deabbc2e25fe67a3ad241eef`</sub>
+🌐 **O teste grátis precisa de internet** ao abrir o programa. Quem já comprou usa normalmente sem internet.
+
+<sub>Para conferir o arquivo (SHA-256): `691bc88780d94f7b38e76e292175d38d23a4a309f47d5dfc449aca07357cc527`</sub>
 
 ---
 
